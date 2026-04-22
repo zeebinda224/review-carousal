@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glowly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header>
+    <div class="logo">✦ Glowly</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Products</a>
+      <a href="#" class="nav-active">Reviews</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="brand-line">
+    <span class="brand-label">Customer Reviews</span>
+    <h1 class="brand-heading">Hear it from our customers</h1>
+    <p class="brand-sub">Over 10,000 happy customers have shared their experience with Glowly. Here's what they love.</p>
+  </div>
+
+  <section class="reviews">
+    <h2>What our customers say</h2>
+
+    <div class="carousel-wrapper">
+      <button class="arrow" id="prev">&#8592;</button>
+
+      <div class="viewport">
+        <div class="track" id="track">
+
+          <div class="card">
+            <div class="card-top">
+              <img src="https://i.pravatar.cc/80?img=47" alt="Sarah Johnson" />
+              <div>
+                <strong>Sarah Johnson</strong>
+                <span>Skincare Enthusiast</span>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p>"I've tried so many brands but nothing compares. My skin has never looked this healthy and I get compliments every single day now!"</p>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <img src="https://i.pravatar.cc/80?img=12" alt="Ahmed Raza" />
+              <div>
+                <strong>Ahmed Raza</strong>
+                <span>Wellness Coach</span>
+                <div class="stars">★★★★</div>
+              </div>
+            </div>
+            <p>"Fast delivery, beautiful packaging, and the product actually works. I've been recommending Glowly to everyone I know. Absolutely love it!"</p>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <img src="https://i.pravatar.cc/80?img=32" alt="Priya Mehra" />
+              <div>
+                <strong>Priya Mehra</strong>
+                <span>Beauty Blogger</span>
+                <div class="stars">★★★</div>
+              </div>
+            </div>
+            <p>"After two weeks, my dark spots started fading. My skin feels so soft and fresh. This serum is genuinely the best thing I've bought this year."</p>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <img src="https://i.pravatar.cc/80?img=25" alt="Fatima Malik" />
+              <div>
+                <strong>Fatima Malik</strong>
+                <span>Yoga Instructor</span>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p>"I have very sensitive skin and was scared to try new things. Glowly was so gentle yet so effective. No irritation at all — just happy glowing skin!"</p>
+          </div>
+
+        </div>
+      </div>
+
+      <button class="arrow" id="next">&#8594;</button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <footer>
+    <span>✦ Glowly</span>
+    <span>© 2026 Glowly. All rights reserved.</span>
+    <span>Made with ♥ for your skin</span>
+  </footer>
+
+  <script src="review.js"></script>
+</body>
+</html>
