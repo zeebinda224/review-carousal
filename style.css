@@ -178,10 +178,9 @@ nav a:hover { color: var(--gold); }
   font-style: italic;
 }
 
-/* ARROWS */
 .arrow {
-  width: 44px;
-  height: 44px;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
   border: 1.5px solid #e8d5b0;
   background: #fff;
@@ -189,6 +188,11 @@ nav a:hover { color: var(--gold); }
   font-size: 1.1rem;
   cursor: pointer;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
   transition: background 0.2s, border-color 0.2s, transform 0.2s;
 }
 
